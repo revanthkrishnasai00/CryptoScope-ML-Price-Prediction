@@ -226,18 +226,3 @@ The model relies on historical OHLCV-derived features and cannot directly accoun
 Future work includes completing the revised Litecoin–Ethereum experiment, evaluating cross-market features, testing adaptive training windows on fresh observations, statistically comparing forecast errors and confirming a stable dashboard deployment.
 
 This project is intended for academic research and demonstration, not financial advice or automated trading.
-
-## References and acknowledgements
-
-1. Vijh, M., Chandola, D., Tikkiwal, V. A., & Kumar, A. (2020). *Stock Closing Price Prediction using Machine Learning Techniques*. Procedia Computer Science, 167, 599–606. [DOI](https://doi.org/10.1016/j.procs.2020.03.326).
-2. [Kraken historical OHLCVT data](https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data) and [public OHLC API](https://docs.kraken.com/api/docs/rest-api/get-ohlc-data/).
-3. [LazyPredict](https://github.com/shankarpandala/lazypredict).
-4. [Scikit-learn documentation](https://scikit-learn.org/stable/).
-5. [Streamlit documentation](https://docs.streamlit.io/).
-6. Dr. Nidhi Goyal, *Essentials of Data Science — Lecture 6: Project Guidelines*, Mahindra University, 2026.
-
-We acknowledge our course instructor and the maintainers of the public data sources and open-source Python libraries used in this work. The notebook and documentation were developed with AI assistance; the reported numerical findings are based on available experiment outputs, not generated example scores.
-
-### Contributors
-
-Add the actual team members, roll numbers and individual contributions here before publishing the repository.
