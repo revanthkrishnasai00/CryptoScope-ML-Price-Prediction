@@ -4,6 +4,7 @@
 
 Essentials of Data Science (CS5113) | M.Tech | Mahindra University  
 Course Instructor: Dr. Nidhi Goyal
+youtube link: https://youtu.be/--pbrwSE8DE?si=AXjHUGXP7XeQoTun
 
 ## Overview
 
